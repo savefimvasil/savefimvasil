@@ -2,9 +2,9 @@
 
 Senior Front-End Engineer focused on building scalable and accessible web applications.
 
-- Building [Tily](trytily.com)
-- 8+ years in software development  
-- Vue.js, React,  Node.js, TypeScript
+- Building [Tily](trytily.com) - 
+- 9+ years in software development  
+- Node.js, TypeScript, C#, Vue.js, React.js, a little bit of ML
 - GovTech, EdTech
 - HealthTech & NHS-related products  
 - Interested in software architecture, product design, accessibility and AI-assisted engineering
