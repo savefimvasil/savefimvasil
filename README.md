@@ -9,4 +9,4 @@ Senior Product Engineer. I build products end to end: backend, frontend and infr
 
 ## Tech
 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,ts,nodejs,nestjs,postgres,mongodb,docker,nginx,githubactions,react,nextjs,vue,nuxt,js,tailwind,vite&perline=10)](https://skillicons.dev)
+<img src="tech.svg" alt="C#, .NET, TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, Docker, nginx, GitHub Actions, React, Next.js, Vue, Nuxt, JavaScript, Tailwind, Vite" width="520">
