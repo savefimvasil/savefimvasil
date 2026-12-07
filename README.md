@@ -9,4 +9,4 @@ Senior Product Engineer. I build products end to end: backend, frontend and infr
 
 ## Tech
 
-<img src="tech.svg" alt="C#, .NET, TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, Docker, GitHub Actions, React, Next.js, Vue, Nuxt, JavaScript, Tailwind, Vite" width="520">
+<img src="tech.svg" alt="C#, .NET, TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, Docker, nginx, GitHub Actions, React, Next.js, Vue, Nuxt, JavaScript, Tailwind, Vite" width="520">
