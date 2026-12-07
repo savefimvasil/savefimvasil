@@ -1,6 +1,6 @@
 # Hi, I'm Yukhym 👋
 
-Senior Front-End Engineer focused on building scalable and accessible web applications.
+Senior Product Engineer focused on building scalable and accessible web applications.
 
 - Building [Tily](https://trytily.com)
 - 9+ years in software development  
